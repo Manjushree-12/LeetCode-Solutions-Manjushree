@@ -80,6 +80,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0205-isomorphic-strings](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0349-intersection-of-two-arrays) |
@@ -198,6 +199,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0067-add-binary](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0345-reverse-vowels-of-a-string) |
@@ -247,6 +249,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0075-sort-colors](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0389-find-the-difference) |
