@@ -8,6 +8,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | ------- |
 | [0001-two-sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0016-3sum-closest) |
@@ -167,6 +168,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0018-4sum) |
@@ -428,6 +430,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1975-maximum-matrix-sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/1975-maximum-matrix-sum) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
