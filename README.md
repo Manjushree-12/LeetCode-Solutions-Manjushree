@@ -374,6 +374,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0110-balanced-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0222-count-complete-tree-nodes) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
@@ -384,6 +385,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0104-maximum-depth-of-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0112-path-sum) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
@@ -405,6 +407,7 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | [0110-balanced-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0222-count-complete-tree-nodes) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0404-sum-of-left-leaves) |
 ## Memoization
@@ -518,4 +521,12 @@ This repository contains my solutions to various LeetCode problems, primarily so
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
