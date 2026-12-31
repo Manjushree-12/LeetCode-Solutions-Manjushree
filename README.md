@@ -535,4 +535,8 @@ This repository contains my solutions to various LeetCode problems, primarily so
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Manjushree-12/LeetCode-Solutions-Manjushree/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
